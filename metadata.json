@@ -1,0 +1,6 @@
+{
+  "name": "Capitales del Mundo con Samantha",
+  "description": "Un juego educativo interactivo de geografía con voz para aprender países y capitales.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

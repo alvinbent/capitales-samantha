@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #FDF9F3;
+  --color-primary: #FF7043;
+  --color-secondary: #4DB6AC;
+  --color-accent: #FFD54F;
+  --color-text: #37474F;
+  --color-correct: #81C784;
+  --color-error: #E57373;
+  
+  --font-sans: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text font-sans overflow-x-hidden;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+}
